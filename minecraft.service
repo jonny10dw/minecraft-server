@@ -1,0 +1,16 @@
+[Unit]
+Description=Minecraft Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=minecraft-runner
+WorkingDirectory=/opt/minecraft-server
+ExecStart=/usr/bin/java -Xmx4G -Xms4G -jar minecraft_server.26.3.jar nogui
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
