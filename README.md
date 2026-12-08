@@ -4,6 +4,10 @@
 
 ---
 
+## External links:
+  * https://www.minecraft.net/en-us/download/server
+  * https://minecraft.wiki/w/Server.properties
+
 ## Commands to run step by step
 
 ```console
